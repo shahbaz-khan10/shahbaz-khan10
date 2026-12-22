@@ -1,144 +1,176 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:164E63,100:0F766E&height=190&section=header&text=SHAHBAZ%20KHAN&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Shahbaz Khan profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B1220,45:164E63,100:0F766E&text=SHAHBAZ%20KHAN&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Python%20Backend%20%7C%20AI%20Integration&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Shahbaz Khan — Software Developer" />
 
-<h3>Software Developer · Full-Stack Engineering · Python Backend · AI Integration</h3>
+<a href="https://github.com/shahbaz-khan10"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="mailto:jhonesamith@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Karachi-Pakistan-334155?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Karachi, Pakistan" />
 
-<p>
-  <a href="https://github.com/shahbaz-khan10"><img src="https://img.shields.io/badge/GitHub-shahbaz--khan10-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="mailto:jhonesamith@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Karachi-Pakistan-334155?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1100&color=5EEAD4&center=true&vCenter=true&width=720&lines=I+build+useful+software%2C+not+just+screens.;Python+Backend+%7C+Full-Stack+Development;Exploring+AI-powered+products+and+automation;Learn.+Build.+Improve." alt="Developer focus animation" />
+
+**Open to remote opportunities · Freelance projects · Technical collaboration**
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="52%" valign="middle">
+
+## Hello, I'm Shahbaz.
+
+I’m a software developer interested in building practical products — from backend services and full-stack applications to AI-powered tools.
+
+My strongest direction is **Python backend development**, supported by frontend and mobile development experience. I enjoy understanding a problem, designing a useful solution, and improving it through real implementation.
+
+- Based in Karachi, Pakistan
+- Around 2 years of combined software development and AI Lab experience
+- Studying AI & Data Science at SMIT
+- Currently learning Google Cloud
+
+</td>
+<td width="48%" align="center" valign="middle">
+
+<img src="./assets/developer-at-work.svg" width="100%" alt="Animated illustration of a developer working at a computer" />
+
+</td>
+</tr>
+</table>
+
+## What I Work With
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,js,ts,react,nextjs,tailwind,postgres,sqlite,git,github,docker,vscode&perline=7" alt="Technology stack" />
 </p>
 
-**Open to remote opportunities · Freelance projects · Collaboration**
-
-</div>
-
----
-
-## Professional Summary
-
-I am a software developer focused on building practical web applications, backend systems, and AI-powered products. I enjoy turning requirements into maintainable software—from designing APIs and data flows to building user interfaces and integrating intelligent features.
-
-My current direction is **Python backend engineering and applied AI**, supported by full-stack and mobile development experience.
-
-## Core Strengths
-
-| Area | Focus |
+| Area | Technologies & interests |
 |---|---|
-| Backend Engineering | Python, FastAPI, Django, REST APIs |
-| Frontend Development | React, Next.js, TypeScript |
-| Mobile Development | React Native |
-| Data & Storage | PostgreSQL, SQLite |
-| AI Integration | LLM applications, local AI workflows, document retrieval, voice automation |
-| Engineering Workflow | Git, GitHub, Docker, debugging, iterative delivery |
+| Backend | Python, FastAPI, Django, REST APIs |
+| Frontend | React, Next.js, JavaScript, TypeScript |
+| Mobile | React Native |
+| Databases | PostgreSQL, SQLite |
+| AI & Automation | LLM integration, local AI workflows, voice automation, document-based knowledge |
+| Tools | Git, GitHub, Docker, VS Code |
 
-## Featured Work
+## Selected Projects
 
-### MAHNOOR AI — Personal AI Assistant
-A modular, local-first assistant project exploring conversational AI, searchable memory, document knowledge, and multilingual interaction.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** Python · FastAPI · React · SQLite · Ollama  
-**Status:** Active development. See the repository for implemented features and current limitations.
+### [MAHNOOR AI](https://github.com/shahbaz-khan10/mahnoor-ai)
 
-[Explore repository →](https://github.com/shahbaz-khan10/mahnoor-ai)
+**Personal AI assistant · Active development**
 
-### AI Video Studio — Generative Media
-A web-based studio exploring local text-to-image and text-to-video model workflows with a Python API.
+A local-first assistant project exploring conversational AI, shared memory, document knowledge, and multilingual interaction.
 
-**Technologies:** Next.js · React · TypeScript · Tailwind CSS · FastAPI  
-**Status:** In development; consult the project README for workflow availability.
+**Python** · **FastAPI** · **React** · **SQLite** · **Ollama**
 
-[Explore repository →](https://github.com/shahbaz-khan10/ai_video-gen)
+</td>
+<td width="50%" valign="top">
 
-### AI Sales Calling Agent — Voice Automation
-A self-hosted voice-agent project combining speech processing, conversational AI, product knowledge, and an administration interface.
+### [AI Video Generation](https://github.com/shahbaz-khan10/ai_video-gen)
 
-**Technologies:** Python · FastAPI · Next.js · PostgreSQL · Ollama  
-**Status:** Development build; external telephony configuration is required for real phone calls.
+**Generative media · In development**
 
-[Explore repository →](https://github.com/shahbaz-khan10/colling-agent)
+A project exploring AI video-generation workflows and a usable studio experience around generative models.
 
-### Garments ERP — Business Management
-An ERP foundation focused on authentication, role-based permissions, audit logging, and administrative workflows.
+**Python** · **FastAPI** · **React** · **Next.js** · **TypeScript**
 
-**Technologies:** Django · Django Ninja · Next.js · TypeScript · SQLite/PostgreSQL
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[Explore repository →](https://github.com/shahbaz-khan10/FCT_ERP)
+### [AI Sales Calling Agent](https://github.com/shahbaz-khan10/colling-agent)
 
-### NGO Management Platform
-A full-stack application project for NGO operations and digital workflows.
+**Voice automation · Development build**
 
-**Technologies:** Django REST Framework · React · Vite · PostgreSQL
+An AI calling-agent project combining speech workflows, conversational logic, product knowledge, and an admin interface. Real phone calls require external telephony setup.
 
-[Explore repository →](https://github.com/shahbaz-khan10/NGO-Website)
+**Python** · **FastAPI** · **Next.js** · **PostgreSQL**
 
-### Additional Projects
-- [B2B Website](https://github.com/shahbaz-khan10/B2B-website)
-- [Video Studio AI / Dubbing](https://github.com/shahbaz-khan10/video-studio-ai)
+</td>
+<td width="50%" valign="top">
 
----
+### [Garments ERP](https://github.com/shahbaz-khan10/FCT_ERP)
 
-## Technologies
+**Business software**
+
+An ERP project focused on business workflows, authentication, role-based access, and administration.
+
+**Django** · **Django Ninja** · **Next.js** · **TypeScript**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [NGO Management Platform](https://github.com/shahbaz-khan10/NGO-Website)
+
+**Full-stack application**
+
+A web application project for NGO operations and digital management workflows.
+
+**Django REST Framework** · **React** · **Vite** · **PostgreSQL**
+
+</td>
+<td width="50%" valign="top">
+
+### [Video Studio AI](https://github.com/shahbaz-khan10/video-studio-ai)
+
+**AI dubbing & media workflows**
+
+A separate project focused on video and audio dubbing workflows.
+
+[View repository](https://github.com/shahbaz-khan10/video-studio-ai)
+
+</td>
+</tr>
+</table>
+
+**More work:** [B2B Website](https://github.com/shahbaz-khan10/B2B-website) · [Explore all repositories](https://github.com/shahbaz-khan10?tab=repositories)
+
+## Current Learning & Direction
+
+- Improving Python, Django, FastAPI, and backend architecture.
+- Building practical AI applications and automation workflows.
+- Strengthening database design, testing, and deployment skills.
+- Learning Google Cloud fundamentals.
+- Studying AI & Data Science at Saylani Mass IT Training (SMIT).
+
+## GitHub Activity
 
 <div align="center">
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css" alt="Python, JavaScript, TypeScript, HTML and CSS" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shahbaz-khan10&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahbaz-khan10&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
 
-**Frontend & Mobile**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js and Tailwind CSS" />
-
-**Backend, Databases & AI**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite" alt="FastAPI, Django, PostgreSQL and SQLite" />
-<img src="https://img.shields.io/badge/Ollama-Local%20AI-222222?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-
-**Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Git, GitHub, Docker and VS Code" />
+<img width="70%" src="https://streak-stats.demolab.com?user=shahbaz-khan10&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
 
-## Experience & Learning
+## A Little More About Me
 
-- Around 2 years of combined software development and AI Lab experience at Idara Al-Khair.
-- Education: Bachelor of Arts (B.A.).
-- Currently studying AI & Data Science at Saylani Mass IT Training (SMIT).
-- Currently learning Google Cloud; not claiming certification.
-
-## Current Focus
-
-- Strengthening Python backend and API engineering.
-- Building useful AI features with practical, maintainable architecture.
-- Improving software quality through testing, documentation, and iteration.
-- Expanding cloud and deployment knowledge.
-
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shahbaz-khan10&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahbaz-khan10&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=shahbaz-khan10&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-
-</div>
+- **Education:** Bachelor of Arts (B.A.)
+- **Experience:** Around 2 years of combined software development and AI Lab experience at Idara Al-Khair.
+- **Current study:** AI & Data Science — SMIT.
+- **Cloud:** Learning Google Cloud; no certification claimed.
 
 ## Let's Connect
 
-I am interested in remote software development roles, freelance opportunities, and collaborations involving backend systems, full-stack applications, and applied AI.
-
-- **Email:** [jhonesamith@gmail.com](mailto:jhonesamith@gmail.com)
-- **GitHub:** [github.com/shahbaz-khan10](https://github.com/shahbaz-khan10)
-- **Location:** Karachi, Pakistan
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=620&lines=Build+with+purpose.;Learn+continuously.;Improve+with+every+iteration." alt="Build with purpose, learn continuously, improve with every iteration" />
+<a href="mailto:jhonesamith@gmail.com"><img src="https://img.shields.io/badge/Email-jhonesamith%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shahbaz" /></a>
+<a href="https://github.com/shahbaz-khan10"><img src="https://img.shields.io/badge/GitHub-shahbaz--khan10-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:164E63,100:0F766E&height=100&section=footer" width="100%" alt="Profile footer" />
+<br/><br/>
+
+*Good software starts with curiosity — and gets better with every iteration.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:0B1220,50:164E63,100:0F766E" width="100%" alt="Footer" />
 
 </div>
