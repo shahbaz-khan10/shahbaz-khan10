@@ -9,7 +9,7 @@
 **Software Developer | Full-Stack Applications | Python Backend | AI Integration**
 
 [![GitHub](https://img.shields.io/badge/GitHub-shahbaz--khan10-181717?style=for-the-badge&logo=github)](https://github.com/shahbaz-khan10)
-[![Email](https://img.shields.io/badge/Email-Contact- D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhonesamith@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhonesamith@gmail.com)
 [![Location](https://img.shields.io/badge/Karachi-Pakistan-12B886?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Karachi%2C+Pakistan)
 
 **Open to Remote Opportunities · Freelance Projects · Technical Collaboration**
