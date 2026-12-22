@@ -1,147 +1,135 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:123B4A,100:12B886&height=210&section=header&text=SHAHBAZ%20KHAN&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" alt="Shahbaz Khan animated profile header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:164E63,100:0F766E&height=190&section=header&text=SHAHBAZ%20KHAN&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Shahbaz Khan profile banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=42D6B0&center=true&vCenter=true&width=760&lines=Software+Developer;Full-Stack+%26+Python+Backend+Development;Building+Practical+AI-Powered+Applications;Learn.+Build.+Improve." alt="Animated developer introduction" />
+<h3>Software Developer · Full-Stack Engineering · Python Backend · AI Integration</h3>
 
-<br/>
+<p>
+  <a href="https://github.com/shahbaz-khan10"><img src="https://img.shields.io/badge/GitHub-shahbaz--khan10-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="mailto:jhonesamith@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Karachi-Pakistan-334155?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
 
-**Software Developer | Full-Stack Applications | Python Backend | AI Integration**
-
-[![GitHub](https://img.shields.io/badge/GitHub-shahbaz--khan10-181717?style=for-the-badge&logo=github)](https://github.com/shahbaz-khan10)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhonesamith@gmail.com)
-[![Location](https://img.shields.io/badge/Karachi-Pakistan-12B886?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Karachi%2C+Pakistan)
-
-**Open to Remote Opportunities · Freelance Projects · Technical Collaboration**
+**Open to remote opportunities · Freelance projects · Collaboration**
 
 </div>
 
 ---
 
-## About
+## Professional Summary
 
-I build practical software products, backend services, and AI-powered applications. My work focuses on connecting clean user experiences with reliable backend systems, APIs, databases, and useful automation.
+I am a software developer focused on building practical web applications, backend systems, and AI-powered products. I enjoy turning requirements into maintainable software—from designing APIs and data flows to building user interfaces and integrating intelligent features.
 
-I enjoy taking an idea from its requirements through implementation, testing, and iteration. I am especially interested in Python backend engineering and applying AI to real-world products.
+My current direction is **Python backend engineering and applied AI**, supported by full-stack and mobile development experience.
 
-- **Development:** Full-stack web applications, backend services, REST APIs
-- **AI interests:** LLM applications, local AI, voice workflows, and AI-assisted automation
-- **Mobile:** React Native
-- **Currently learning:** Google Cloud, AI, and Data Science
-- **Experience:** Around 2 years of combined software development and AI Lab experience at Idara Al-Khair
-- **Education:** B.A. · AI & Data Science studies at Saylani Mass IT Training (SMIT)
-- **Based in:** Karachi, Pakistan
+## Core Strengths
 
-## Selected Projects
+| Area | Focus |
+|---|---|
+| Backend Engineering | Python, FastAPI, Django, REST APIs |
+| Frontend Development | React, Next.js, TypeScript |
+| Mobile Development | React Native |
+| Data & Storage | PostgreSQL, SQLite |
+| AI Integration | LLM applications, local AI workflows, document retrieval, voice automation |
+| Engineering Workflow | Git, GitHub, Docker, debugging, iterative delivery |
 
-A selection of projects that demonstrate the kinds of systems I work on. Project status is stated honestly; planned features are not presented as completed.
+## Featured Work
 
-### 1. MAHNOOR AI — Local-First Personal AI System
-A modular AI assistant project built around a FastAPI core, searchable memory, document knowledge, and a web interface with Urdu and English support.
+### MAHNOOR AI — Personal AI Assistant
+A modular, local-first assistant project exploring conversational AI, searchable memory, document knowledge, and multilingual interaction.
 
-- **Stack:** Python, FastAPI, SQLite, React, Ollama
-- **Focus:** Conversational AI, memory, document retrieval, book study, and coding-agent workflows
-- **Status:** Active development; see the repository documentation for implemented phases and limitations.
+**Technologies:** Python · FastAPI · React · SQLite · Ollama  
+**Status:** Active development. See the repository for implemented features and current limitations.
 
-[View MAHNOOR AI](https://github.com/shahbaz-khan10/mahnoor-ai)
+[Explore repository →](https://github.com/shahbaz-khan10/mahnoor-ai)
 
-### 2. AI Video Studio — Image & Video Generation
-A local-first AI media application exploring text-to-image and text-to-video generation through a web studio and Python API.
+### AI Video Studio — Generative Media
+A web-based studio exploring local text-to-image and text-to-video model workflows with a Python API.
 
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, FastAPI, Python
-- **Focus:** Local model workflows and an integrated creation interface
-- **Status:** Text-to-image and text-to-video workflows are documented; image-to-video is not yet implemented.
+**Technologies:** Next.js · React · TypeScript · Tailwind CSS · FastAPI  
+**Status:** In development; consult the project README for workflow availability.
 
-[View AI Video Studio](https://github.com/shahbaz-khan10/ai_video-gen)
+[Explore repository →](https://github.com/shahbaz-khan10/ai_video-gen)
 
-### 3. AI Sales Calling Agent
-A self-hosted voice-agent platform combining a conversational AI backend, speech processing, product knowledge, and a management dashboard.
+### AI Sales Calling Agent — Voice Automation
+A self-hosted voice-agent project combining speech processing, conversational AI, product knowledge, and an administration interface.
 
-- **Stack:** Python, FastAPI, Next.js, React, PostgreSQL, Ollama
-- **Focus:** Voice conversations, speech-to-text, text-to-speech, product knowledge, and CRM workflows
-- **Status:** Development build; real phone-network deployment requires external telephony setup.
+**Technologies:** Python · FastAPI · Next.js · PostgreSQL · Ollama  
+**Status:** Development build; external telephony configuration is required for real phone calls.
 
-[View AI Sales Calling Agent](https://github.com/shahbaz-khan10/colling-agent)
+[Explore repository →](https://github.com/shahbaz-khan10/colling-agent)
 
-### 4. Garments ERP — Auth & Admin Management
-A single-factory ERP foundation with authentication, role-based access control, audit logging, employee management, and business master data.
+### Garments ERP — Business Management
+An ERP foundation focused on authentication, role-based permissions, audit logging, and administrative workflows.
 
-- **Stack:** Django, Django Ninja, Next.js, TypeScript, SQLite/PostgreSQL
-- **Focus:** Secure identity, permissions, audit trails, and ERP administration
+**Technologies:** Django · Django Ninja · Next.js · TypeScript · SQLite/PostgreSQL
 
-[View FCT ERP](https://github.com/shahbaz-khan10/FCT_ERP)
+[Explore repository →](https://github.com/shahbaz-khan10/FCT_ERP)
 
-### 5. NGO Management System
-A full-stack platform concept for NGO operations, including public-facing pages, donation workflows, beneficiary records, and workforce management.
+### NGO Management Platform
+A full-stack application project for NGO operations and digital workflows.
 
-- **Stack:** Django REST Framework, React, Vite, PostgreSQL
-- **Focus:** API-driven application development and operational workflows
+**Technologies:** Django REST Framework · React · Vite · PostgreSQL
 
-[View NGO Website](https://github.com/shahbaz-khan10/NGO-Website)
+[Explore repository →](https://github.com/shahbaz-khan10/NGO-Website)
 
-## Technical Skills
+### Additional Projects
+- [B2B Website](https://github.com/shahbaz-khan10/B2B-website)
+- [Video Studio AI / Dubbing](https://github.com/shahbaz-khan10/video-studio-ai)
 
-**Languages & Web**
+---
+
+## Technologies
+
+<div align="center">
+
+**Languages**
 <br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css" alt="Python, JavaScript, TypeScript, HTML and CSS" />
 
 **Frontend & Mobile**
 <br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" alt="React, Next.js and Tailwind CSS" />
 
-**Backend, Data & AI**
+**Backend, Databases & AI**
 <br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
+<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite" alt="FastAPI, Django, PostgreSQL and SQLite" />
+<img src="https://img.shields.io/badge/Ollama-Local%20AI-222222?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
 
-**Tools & Workflow**
+**Tools**
 <br/>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-## Developer Mindset
-
-<div align="center">
-
-```python
-class ShahbazKhan:
-    role = "Software Developer"
-    focus = ["Full-Stack", "Python Backend", "AI Integration"]
-    currently_learning = ["Google Cloud", "AI", "Data Science"]
-
-    def approach(self):
-        return "Understand → Build → Test → Improve"
-
-print(ShahbazKhan().approach())
-```
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Git, GitHub, Docker and VS Code" />
 
 </div>
 
-## GitHub Activity
+## Experience & Learning
+
+- Around 2 years of combined software development and AI Lab experience at Idara Al-Khair.
+- Education: Bachelor of Arts (B.A.).
+- Currently studying AI & Data Science at Saylani Mass IT Training (SMIT).
+- Currently learning Google Cloud; not claiming certification.
+
+## Current Focus
+
+- Strengthening Python backend and API engineering.
+- Building useful AI features with practical, maintainable architecture.
+- Improving software quality through testing, documentation, and iteration.
+- Expanding cloud and deployment knowledge.
+
+## GitHub Overview
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shahbaz-khan10&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahbaz-khan10&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shahbaz-khan10&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahbaz-khan10&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=shahbaz-khan10&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=shahbaz-khan10&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
 
 ## Let's Connect
 
-I welcome conversations about software development, backend engineering, AI-powered applications, remote roles, freelance work, and collaboration.
+I am interested in remote software development roles, freelance opportunities, and collaborations involving backend systems, full-stack applications, and applied AI.
 
 - **Email:** [jhonesamith@gmail.com](mailto:jhonesamith@gmail.com)
 - **GitHub:** [github.com/shahbaz-khan10](https://github.com/shahbaz-khan10)
@@ -149,8 +137,8 @@ I welcome conversations about software development, backend engineering, AI-powe
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=1000&color=42D6B0&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Let's+build+something+meaningful+together.;Keep+learning.+Keep+building." alt="Animated closing message" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=620&lines=Build+with+purpose.;Learn+continuously.;Improve+with+every+iteration." alt="Build with purpose, learn continuously, improve with every iteration" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:123B4A,100:12B886&height=115&section=footer" width="100%" alt="Animated footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:164E63,100:0F766E&height=100&section=footer" width="100%" alt="Profile footer" />
 
 </div>
