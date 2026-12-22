@@ -135,6 +135,18 @@ Some projects are currently private and therefore their source code is not publi
 
 <img width="70%" src="https://streak-stats.demolab.com?user=shahbaz-khan10&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
+<br/>
+
+### Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahbaz-khan10/shahbaz-khan10/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shahbaz-khan10/shahbaz-khan10/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/shahbaz-khan10/shahbaz-khan10/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
 </div>
 
 ## A Little More About Me
