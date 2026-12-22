@@ -55,84 +55,68 @@ My strongest direction is **Python backend development**, supported by frontend 
 | AI & Automation | LLM integration, local AI workflows, voice automation, document-based knowledge |
 | Tools | Git, GitHub, Docker, VS Code |
 
-## Selected Projects
+## Selected Public Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [MAHNOOR AI](https://github.com/shahbaz-khan10/mahnoor-ai)
+### [AI Video Studio](https://github.com/shahbaz-khan10/ai_video-gen)
 
-**Personal AI assistant · Active development**
+**Generative media · Public repository**
 
-A local-first assistant project exploring conversational AI, shared memory, document knowledge, and multilingual interaction.
+A project exploring AI video-generation workflows and a studio experience around generative models.
 
-**Python** · **FastAPI** · **React** · **SQLite** · **Ollama**
+**Python** · **FastAPI** · **React** · **Next.js** · **TypeScript**
 
 </td>
 <td width="50%" valign="top">
 
-### [AI Video Generation](https://github.com/shahbaz-khan10/ai_video-gen)
+### [AI Sales Calling Agent](https://github.com/shahbaz-khan10/colling-agent)
 
-**Generative media · In development**
+**Voice automation · Public repository**
 
-A project exploring AI video-generation workflows and a usable studio experience around generative models.
+A self-hosted voice-agent platform combining speech workflows, conversational AI, product knowledge, and a dashboard. Real phone deployment requires external telephony setup.
 
-**Python** · **FastAPI** · **React** · **Next.js** · **TypeScript**
+**Python** · **FastAPI** · **Next.js** · **PostgreSQL**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [AI Sales Calling Agent](https://github.com/shahbaz-khan10/colling-agent)
-
-**Voice automation · Development build**
-
-An AI calling-agent project combining speech workflows, conversational logic, product knowledge, and an admin interface. Real phone calls require external telephony setup.
-
-**Python** · **FastAPI** · **Next.js** · **PostgreSQL**
-
-</td>
-<td width="50%" valign="top">
-
 ### [Garments ERP](https://github.com/shahbaz-khan10/FCT_ERP)
 
-**Business software**
+**Business software · Public repository**
 
 An ERP project focused on business workflows, authentication, role-based access, and administration.
 
 **Django** · **Django Ninja** · **Next.js** · **TypeScript**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### [NGO Management Platform](https://github.com/shahbaz-khan10/NGO-Website)
+### [Cinema AI Dub](https://github.com/shahbaz-khan10/video-studio-ai)
 
-**Full-stack application**
+**Video & audio workflow · Public repository**
 
-A web application project for NGO operations and digital management workflows.
+A browser-first video workflow foundation with project management, resumable uploads, media probing, preview, and processing jobs. AI dubbing stages are not yet enabled.
 
-**Django REST Framework** · **React** · **Vite** · **PostgreSQL**
-
-</td>
-<td width="50%" valign="top">
-
-### [Video Studio AI](https://github.com/shahbaz-khan10/video-studio-ai)
-
-**AI dubbing & media workflows**
-
-A separate project focused on video and audio dubbing workflows.
-
-[View repository](https://github.com/shahbaz-khan10/video-studio-ai)
+**Python** · **FastAPI** · **React** · **TypeScript**
 
 </td>
 </tr>
 </table>
 
-**More work:** [B2B Website](https://github.com/shahbaz-khan10/B2B-website) · [Explore all repositories](https://github.com/shahbaz-khan10?tab=repositories)
+## Additional Development Work
+
+Some projects are currently private and therefore their source code is not publicly viewable:
+
+- **MAHNOOR AI** — personal AI assistant and knowledge system.
+- **Allah Ke Banday Foundation** — NGO website and management platform.
+- **Tradeway B2B** — seller, product catalogue, and inventory workflows.
+
+**More public work:** [Explore all public repositories](https://github.com/shahbaz-khan10?tab=repositories) · [B2B Website project](https://github.com/shahbaz-khan10/B2B-website) is currently private.
 
 ## Current Learning & Direction
 
